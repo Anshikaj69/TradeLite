@@ -1,0 +1,8 @@
+.DS_Store
+*.xcuserstate
+xcuserdata/
+.build/
+.swiftpm/xcode/
+Secrets.swift
+*.secret
+SETUP.md
